@@ -1,0 +1,321 @@
+<html>
+
+<head>
+    
+<meta charset="utf8">
+<meta name="viewport" content="width=device-width, initial scale=1">
+<title>L’assenzio</title>
+<link rel="shortcut icon" href="/">
+
+
+<style>
+
+@font-face {
+  font-family: 'webfont';
+  src: url(https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/000webfont.ttf);
+}
+
+:root, body.❀{
+--color: #fff;
+--font: #000;
+--link: #77bfa3;
+--h2: #00b4d8;
+}
+
+body.✿{
+--color: #000;
+--font: #fff;
+--link: #bfd8bd;
+--h2: #90e0ef;
+}
+
+:root, body.❀{
+--color: #fff;
+--font: #000;
+--link: #77bfa3;
+--h2: #00b4d8;
+--h3: #00b4d8;
+}
+
+body.✿{
+--color: #000;
+--font: #fff;
+--link: #bfd8bd;
+--h2: #90e0ef;
+--h3: #90e0ef;
+}
+
+
+a{
+color: var(--link);
+text-decoration: none;
+}
+
+a:hover{
+color: var(--link);
+text-decoration: underline dotted;
+cursor: crosshair;
+}
+
+a:visited{
+color: var(--link);
+}
+
+::selection{
+background: #00b4d8;
+color: #fff;
+}
+
+h2{
+color: var(--h2)
+}
+
+h3{
+color: var(--h3)
+}
+
+b, i{
+color: #e5383b;
+}
+
+
+body{
+background: var(--color);
+color: var(--font);
+font-size: 1em;
+font-family: times;
+}
+
+.link{
+width: 40%;
+margin-left: auto;
+margin-right: auto;
+text-align: center;
+}
+
+.main{
+width: 40%;
+margin-left: auto;
+margin-right: auto;
+margin-top: 1em;
+}
+
+.theme-toggle {
+all: unset;
+position: fixed;
+top: 10px; right: 10px;
+color: var(--link);
+padding: 0.2em;
+font-weight: bold;
+border: 1px dotted var(--link);
+cursor: crosshair;
+z-index: 1000;
+}
+body.✿ .theme-toggle {
+color: var(--link);
+border-color: var(--link);
+}
+    
+ 
+.tooltip {
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted var(--link);
+  cursor: crosshair;
+}
+
+.tooltiptext {
+  visibility: hidden;
+  width: 250px;
+  background-color: var(--color);
+  color: var(--font);
+  text-align: center;
+  border: 1px dotted var(--link);
+  border-radius: 6px;
+  padding: 5px 0;
+  position: absolute;
+  z-index: 1;
+  bottom: 100%;
+  left: 65%;
+  margin-left: -65px;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+}
+
+
+#xenicWebring {
+    font-size: 1em;
+}
+
+#ringFlag {
+background: url('https://file.garden/ard98b23HZ4-I5i_/assenzio/Boygirlthing.png');
+}
+
+#ringPrev {
+    background: url('https://file.garden/ard98b23HZ4-I5i_/assenzio/left_arrow.png');
+}
+
+#ringNext {
+    background: url('https://file.garden/ard98b23HZ4-I5i_/assenzio/right_arrow.png');
+}
+
+
+@media (max-width:800px){
+
+.link{
+width: 95%;
+}
+
+.main{
+width: 95%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+ <button id="theme-toggle" class="theme-toggle">dark theme</button>
+
+   <script>
+    /* === this is the script for the colour change! Put it before you close the </body> === */
+    const btn = document.getElementById('theme-toggle');
+    const saved = localStorage.getItem('theme');
+
+    function setTheme(t) {
+      document.body.classList.remove('❀','✿');
+      document.body.classList.add(t);
+      localStorage.setItem('theme', t);
+      /* === here u can change the emoji or writing that appears on the button === */
+     btn.textContent = t === '✿' ? '✿' : '❀';
+    }
+
+    if (saved === '❀' || saved === '✿') {
+      setTheme(saved);
+    } else {
+      const dark = window.matchMedia('(prefers-color-scheme: ✿)').matches;
+      setTheme(dark ? '✿' : '❀');
+    }
+
+    btn.addEventListener('click', () => {
+      const current = document.body.classList.contains('✿') ? '✿' : '❀';
+      setTheme(current === '✿' ? '❀' : '✿');
+    });
+  </script>
+
+<div class="link">
+<img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/89d.gif" width="50%" style="-webkit-mask-image: url(https://i.ibb.co/JjDXBPr/ED5929-CE-1-D66-4-EC4-8-F8-A-14792-D8-F2384.png);-webkit-mask-size: 100%;-webkit-mask-repeat: no-repeat;border-radius: 1px;-webkit-mask-position: center;     
+    ">
+<br>
+<h2 style="margin-bottom:0px;margin-top:-25px;margin-left:40%;">L'assenzio</h2>
+<a href="/index.html">Inizio</a> 
+<a href="/webmaster.html">Webmaster</a> 
+<font style="text-decoration: line-through;"><a href="/">Sito</a></font>
+<a href="/scrittoio.html">Scrittoio</a>
+<font style="text-decoration: line-through;"><a href="/">Studio</a></font>
+<font style="text-decoration: line-through;"><a href="/">Media</a></font>
+<font style="text-decoration: line-through;"><a href="/">Shrines</a></font>
+<a href="/links.html">Links</a> 
+<a href="https://assenzio.atabook.org/">Guestbook </a>
+
+<br><br>
+<a href="/internet.html">Cliques/Fanlistings</a>
+
+</div>
+
+<div class="main">
+<h2 style="margin-bottom:0px">Benvenut* ⋆˚꩜｡</h2>
+Voglio darti il benvenuto nella mia cantina personale, il mio posto preferito dove mettere i miei pensieri e archiviare qualsiasi cosa che riguarda me o le cose che mi piacciono.
+<br>
+Un posto dove posso rifugiarmi, lontano dai social media moderni.
+<br><br>
+Gli update non saranno regolari, aggiungerò qualcosa quando avrò voglia di aggiungere qualcosa.
+<br>
+Tutto il sito, per ora, è in italiano, ma provvederò a fare una traduzione dell'intero sito in un futuro prossimo.
+<br><br>
+Il sito non è perfettamente formattato per mobile, ma dovrebbe comunque essere compatibile.
+<br><br>
+
+<b>ITA: al momento non sono presenti contenuti NSFW, ma il mio sito è consigliato solo per un pubblico adulto è può contenere</b> <div class="tooltip"><b>materile sensibile.</b>
+  <span class="tooltiptext">autolesionismo, abuso, sangue (gore/guro), discussioni riguardo la salute mentale, dinamiche tossiche.</span>
+</div>
+<br>
+<b>I contentuti sensibili sono segnalati con ⚠️, mentre i contenuti 18+ con 🔞</b>
+<br><br>
+<b>ENG: this is an NSFW site, despite not having explicit content yet, and</b> <div class="tooltip"><b>can contain sensible material</b>
+<span class="tooltiptext">self harm, abuse, blood (gore/guro), discussions of mental health in general, toxic dynamics.</span>
+</div>
+<br>
+<b>Sensible content can be identified with the ⚠️ icon, 18+ content with the 🔞 icon.</b>
+
+<br><br>
+
+<a href="https://www.mabsland.com/Adoption.html"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/warning.png" width="88px" height="31px"></a>
+<a href="https://fujofans.scumsuck.com/"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/fujofan.png" width="88px" height="31px"></a>
+<img src="https://i.postimg.cc/mrzQnsxW/dumb-web.gif" width="88px" height="31px"> 
+<img src="https://i.postimg.cc/TPLrs68X/no-child.png" width="88px" height="31px"> 
+<a href="https://notbyai.fyi/"><img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/Produced-By-Human-Not-By-AI-Badge-white.png" width="88px" height="31px"></a>
+
+<br><br>
+
+ <div style="text-align:center">
+<a href="https://baccyflap.com/noai/?prv&s=aeo" target="_top">« prev</a> |
+<a href="https://baccyflap.com/noai" target="_blank">no ai webring</a>
+<a style="font-size:60%" href="https://baccyflap.com/noai/?rnd" target="_top">(random)</a> |
+<a href="https://baccyflap.com/noai/?nxt&s=aeo" target="_top">next »</a>
+</div> 
+
+<div style="margin: auto; text-align: center;">
+	  <div style="display: flex; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 0.25rem; font-size: 1.5rem;">
+	    <a href="https://penandpaperwebring.neocities.org/?action=previous"><img src="https://penandpaperwebring.neocities.org/images/PAPWARROW.png" alt="⤺" /></a>
+	    <a  style="font-size: 1rem;" href="https://penandpaperwebring.neocities.org/"><img src="https://penandpaperwebring.neocities.org/images/PAPW.png" style="margin: auto;" alt="Pen and Paper Webring" /></a>
+	    <a href="https://penandpaperwebring.neocities.org/?action=next"><img src="https://penandpaperwebring.neocities.org/images/PAPWARROW2.png" alt="⤻" /></a>
+	  </div>
+	  <a href="https://penandpaperwebring.neocities.org/?action=random"><img src="https://penandpaperwebring.neocities.org/images/PAPWARROWRANDOM.png" alt="random" /></a>
+	</div>
+	
+<div style="text-align: center; font-family: serif; font-size: 16px;">
+  <a href="https://loominggrey.neocities.org/webring" style="color: var(--link);">cupid's worst nightmare</a><br>
+  <a href="https://loominggrey.neocities.org/webring?action=previous" style="color: var(--link);">← prev</a> | 
+  <a href="https://loominggrey.neocities.org/webring?action=random" style="color: var(--link); text-decoration: none;">♡</a> | 
+  <a href="https://loominggrey.neocities.org/webring?action=next" style="color: var(--link);">next →</a>
+</div>
+
+<div id="XOTNwebring" class="externalWebring">
+<script type="text/javascript" src="https://xenics.neocities.org/onionring-variables.js"></script>
+<script type="text/javascript" src="https://xenics.neocities.org/onionring-widget-b.js"></script>
+<link rel="stylesheet" href="https://xenics.neocities.org/onionring.css">
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 1px; width: 96px; margin: 1em auto;">
+  <a href="https://itawebring.altervista.org/" target="_blank"><img src="https://itawebring.altervista.org/buttons/ITA_1.png" style="image-rendering: pixelated"></a>
+  <span style="display: flex;">
+    <a href="https://itawebring.altervista.org/anello?d=prev&url=https://assenzio.vercel.app/" target="_blank"><img src="https://itawebring.altervista.org/buttons/left.png" style="image-rendering: pixelated"></a>
+    <a href="https://itawebring.altervista.org/anello?d=rand" target="_blank"><img src="https://itawebring.altervista.org/buttons/random.png" style="image-rendering: pixelated"></a>
+    <a href="https://itawebring.altervista.org/anello?d=next&url=https://assenzio.vercel.app/" target="_blank"><img src="https://itawebring.altervista.org/buttons/right.png" style="image-rendering: pixelated"></a>
+  </span>
+</div>
+
+<link rel="stylesheet" type="text/css" href="https://file.garden/ZrZSgsrYfQXsO7QH/ww/webmasterwebring.css">
+<center> <a href="https://webmasterwebring.netlify.app?Gin-previous">&larr;</a> <a href="https://webmasterwebring.netlify.app">Webmaster Webring</a> <a href="https://webmasterwebring.netlify.app?Gin-random">?</a> <a href="https://webmasterwebring.netlify.app?Gin-next">&rarr;</a> </center>
+
+<center> <a href="https://funnyorangecat.neocities.org/rockerring?action=previous"><img src="https://i.postimg.cc/g0fwJL1H/output-onlinepngtools.png" width="40px"/></a>
+
+<a href="https://funnyorangecat.neocities.org/rockerring"><img src="https://i.postimg.cc/VLrBjKnL/rockerring.png" width="100px"/></a>
+
+<a href="https://funnyorangecat.neocities.org/rockerring?action=next"><img src="https://i.postimg.cc/D0h8Qkv6/output-onlinepngtools(1).png" width="40px"/></a> </center>
+
+<a href="/"><img src="https://file.garden/aP5vCKAZw0hKw66q/17261.png" width="20%" title="Cliccami! :3" style="float:right;margin-top:150px"></a>
+
+<br><br>
+
+</div>
+
+</body>
+
+</html>
