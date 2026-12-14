@@ -7,43 +7,37 @@
 <title>Tutto (quasi) su di me</title>
 <link rel="shortcut icon" href="/">
 
+
 <style>
 
-:root, body.❀{
---color: #fff;
---font: #000;
---link: #77bfa3;
---h2: #00b4d8;
---h3: #00b4d8;
-}
-
-body.✿{
---color: #000;
---font: #fff;
---link: #bfd8bd;
---h2: #90e0ef;
---h3: #90e0ef;
+body{
+--color: #602437;
+--font: #ffe0e9;
+--link: #ff7aa2;
+--h2: #ff7aa2;
+--h3: #ff7aa2;
 }
 
 
 a{
 color: var(--link);
-text-decoration: none;
+text-decoration: underline;
+font-weight: bold;
 }
 
 a:hover{
 color: var(--link);
-text-decoration: underline dotted;
+text-decoration: underline double;
 cursor: crosshair;
 }
 
 a:visited{
-color: var(--link);
+color: #e05780;
 }
 
 ::selection{
-background: #00b4d8;
-color: #fff;
+background: #ff7aa2;
+color: #ffe0e9;
 }
 
 h2{
@@ -55,14 +49,7 @@ color: var(--h3)
 }
 
 b, i{
-color: #e5383b;
-}
-
-[id] {
-	display: none;
-}
-[id]:target {
-  display:block;
+color: #ff7aa2;
 }
 
 
@@ -73,54 +60,25 @@ font-size: 1em;
 font-family: times;
 }
 
-.link{
-width: 40%;
-margin-left: auto;
-margin-right: auto;
-text-align: center;
-}
-
 .main{
 width: 40%;
-margin-left: auto;
-margin-right: auto;
-margin-top: 1em;
+margin-left: 10em;
 }
 
 .list{
 width: 90%;
-height: 100px;
+height: auto;
 overflow: auto;
-border: 1px dotted var(--font);
+border: 1px solid var(--font);
 padding: 0.5em;
 }
-
-.theme-toggle {
-all: unset;
-position: fixed;
-top: 10px; right: 10px;
-color: var(--link);
-padding: 0.2em;
-font-weight: bold;
-border: 1px dotted var(--link);
-cursor: crosshair;
-z-index: 1000;
-}
-body.✿ .theme-toggle {
-color: var(--link);
-border-color: var(--link);
-}
-
 
 
 @media (max-width:800px){
 
-.link{
-width: 95%;
-}
-
 .main{
 width: 95%;
+margin-left: 0em;
 }
 
 .list{
@@ -135,66 +93,24 @@ width: 95%;
 
 <body>
 
-<button id="theme-toggle" class="theme-toggle">dark theme</button>
-
-   <script>
-    /* === this is the script for the colour change! Put it before you close the </body> === */
-    const btn = document.getElementById('theme-toggle');
-    const saved = localStorage.getItem('theme');
-
-    function setTheme(t) {
-      document.body.classList.remove('❀','✿');
-      document.body.classList.add(t);
-      localStorage.setItem('theme', t);
-      /* === here u can change the emoji or writing that appears on the button === */
-     btn.textContent = t === '✿' ? '✿' : '❀';
-    }
-
-    if (saved === '❀' || saved === '✿') {
-      setTheme(saved);
-    } else {
-      const dark = window.matchMedia('(prefers-color-scheme: ✿)').matches;
-      setTheme(dark ? '✿' : '❀');
-    }
-
-    btn.addEventListener('click', () => {
-      const current = document.body.classList.contains('✿') ? '✿' : '❀';
-      setTheme(current === '✿' ? '❀' : '✿');
-    });
-  </script>
-  
-<div class="link">
-<img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/1dc.gif" width="50%" style="-webkit-mask-image: url(https://i.ibb.co/JjDXBPr/ED5929-CE-1-D66-4-EC4-8-F8-A-14792-D8-F2384.png);-webkit-mask-size: 100%;-webkit-mask-repeat: no-repeat;border-radius: 1px;-webkit-mask-position: center;     
-    ">
-<br>
-<h2 style="margin-bottom:0px;margin-top:-30px;margin-left:40%;">L'assenzio</h2>
-<a href="/index.html">Inizio</a> 
-<a href="/webmaster.html">Webmaster</a> 
-<font style="text-decoration: line-through;"><a href="/">Sito</a></font>
-<a href="/scrittoio.html">Scrittoio</a>
-<font style="text-decoration: line-through;"><a href="/">Studio</a></font>
-<font style="text-decoration: line-through;"><a href="/">Media</a></font>
-<font style="text-decoration: line-through;"><a href="/">Shrines</a></font>
-<a href="/links.html">Links</a> 
-<a href="https://assenzio.atabook.org/">Guestbook </a>
-
-<br><br>
-<a href="/yume.html">Yume</a> . <a href="/fanboy.html">Fanboy</a>
-</div>
 
 <div class="main">
 
-<h2 style="margin-bottom:0px">Il webmaster ⋆˚꩜｡</h2>
+<a href="https://musicalpriestess.tumblr.com/post/55960264643/100x100-pixel-icons"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/stocking.png" style="float:left;border:solid 1px #ffe0e9;margin-right:0.5em"></a>
+Nono sono bravo a presentarmi, ma posso provarci.
+<br>
+Potete chiamarmi Gin o Assenzio, mi è indifferente.
+<br>
+Ho 23 anni è utilizzo principalmente termini maschili o neutri su me stesso.
+<br>
+Vivo in Italia, in un luogo non ben definito, è attualmente frequento l'ultimo anno di accademia.
+<br><br>
+Sono abbastanza timido e solitario, esco poco e faccio fatica a fare amicizia con le persone.
+<br>
+Mi lego principalmente con persone che hanno gusti simili ai miei, o che hanno un carattere simile al mio.
+<br><br>
+Mi ritrovo spesso perso nei miei pensieri e a sognare ad occhi aperti.
 
-Non sono molto bravo a descrivermi, è già tanto se riesco a capire qualcosa di me stesso. Ci proverò comunque...
-<br><br>
-Mi potete chiamare Assenzio o Gin, ho 23 anni e uso principalmente <a href="https://pronouns.cc/@assenzio">i pronomi maschili</a>.
-<br>
-Vivo da qualche parte in Italia, frequento una scuola di cinema e provo a vivere come un adulto, anche se mi sembra di non esserlo.
-<br><br>
-Sono abbastanza timido e solitario, faccio fatica a fare nuove amicizie e di solito mi lego solamente a gente che ha i miei stessi interessi.
-<br>
-Mi ritrovo spesso perso nei miei pensieri, e molto spesso mi conduce al navigare per ore su internet, curiosando in giro in questo mare di codici.
 <br><br>
 
 <div class="list">
@@ -211,65 +127,70 @@ Mi ritrovo spesso perso nei miei pensieri, e molto spesso mi conduce al navigare
 <i>Tv tropes:</i> <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/IntrovertedCatPerson">Introverted Cat Person</a>, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/Geek">Geek</a>, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/CovertPervert">Covert Pervert</a>, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/PickyEater">Picky eater</a>, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/AttentionDeficitOohShiny">Attention Deficit, Ooh, Shiny!</a>, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/InVinoVeritas"> In Vino Veritas</a>
 </div>
 
-<br>
+<br><br>
 
-<a href="#interessi">Interessi</a> ✧ <a href="#mecore">Mecore</a>
-
-<div id="interessi">
-
-<h3 style="margin-bottom:0px">Fandom</h3>
-<u>Vocaloid/Utau</u>, <u>DND</u>, South Park, Deltarune, PRSK + altri
-
-<br>
-
-<h3 style="margin-bottom:0px">Altri interessi generali</h3>
-Lost media e preservazione dei media in generale, il cinema, misteri irrisolti, crimini e omicidi, storie di siti/giochi online dimenticati, il genere denpa
-
-
-</div>
-
-
-<div id="mecore">
-
-<h3 style="margin-bottom:0px">Personaggi</h3>
-Alcuni scelti da me personalmente, altri dati da amici o quiz.
-<br>
-<a href="https://www.sekaipedia.org/wiki/Yoisaki_Kanade"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/kanade%20yoisaki" title="Yoisaki Kanade" width="15%"></a>
-<a href="https://www.sekaipedia.org/wiki/Asahina_Mafuyu"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/mafuyu%20asahina" title="Asahina Mafuyu"  width="15%"></a>
-<a href="https://www.sekaipedia.org/wiki/Shinonome_Ena"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/ena%20shinonome" title="Shinonome Ena"  width="15%"></a>
-<a href="https://www.sekaipedia.org/wiki/Akiyama_Mizuki"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/Mizuki%20akiyama" title="Akiyama Mizuki"  width="15%"></a>
-<a href="https://www.sekaipedia.org/wiki/Tenma_Tsukasa"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/temna%20tsukasa.png" title="Tenma Tsukasa" width="15%"></a>
-<a href="https://www.sekaipedia.org/wiki/Kusanagi_Nene"><img src="https://file.garden/aP5vCKAZw0hKw66q/Neocities/nene.png" title="Nene Kusanagi" width="15%"></a>
-
-<a href="https://d4dj.fandom.com/wiki/Shiratori_Kurumi"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/kuromi" title="Shiratori Kurumi" width="15%"></a>
-<a href="https://d4dj.fandom.com/wiki/Fukushima_Noa"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/noa" title="Fukushima Noa" width="15%"></a>
-
-<a href="https://bandori.miraheze.org/wiki/Maruyama_Aya"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/aya" title="Maruyama Aya" width="15%"></a>
-<a href="https://bandori.miraheze.org/wiki/Ushigome_Rimi"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/rimi" title="Ushigome Rimi" width="15%"></a>
-
-<a href="https://alienstage.fandom.com/wiki/Luka"><img src="https://file.garden/aJJVPUa3yQqsHRx2/luka" title="Luka" width="15%"></a>
-<a href="https://alienstage.fandom.com/wiki/Luka"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/sua" title="Sua" width="15%"></a>
-
-<a href="https://umamusu.wiki/Seiun_Sky"><img src="https://file.garden/aJJVPUa3yQqsHRx2/seiunsky.png" title="Seiun Sky" width="15%"></a>
-<a href="https://umamusu.wiki/Agnes_Digital"><img src="https://file.garden/aP5vCKAZw0hKw66q/Neocities/agnes.png" title="Agnes Digital" width="15%"></a>
-<a href="https://umamusu.wiki/Sweep_Tosho"><img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/dc6.png" title="Sweep Tosho" width="15%"></a>
-
-<a href="https://dandys-world-robloxhorror.fandom.com/wiki/Cosmo"><img src="https://file.garden/aJJVPUa3yQqsHRx2/cosmo.png" title="Cosmo, art by rebzibites on pinterest" width="15%"></a>
-<a href="https://battlefordreamisland.fandom.com/wiki/Bubble"><img src="https://file.garden/aJJVPUa3yQqsHRx2/bubble" title="Bubble" width="15%"></a>
-<a href="https://regretevator.fandom.com/wiki/Gregoriah"><img src="https://file.garden/aJJVPUa3yQqsHRx2/Neocities/gregoriah" title="Gregoriah" width="15%"></a>
-<a href="https://needystreameroverload.wiki.gg/wiki/Ame-chan"><img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/aa9.png" title="Ame-chan" width="15%"></a>
-<a href="https://southpark.wiki.gg/wiki/Butters_Stotch"><img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/butter.png" title="Butters Stotch" width="15%"></a>
-<a href="https://love-angel-syndrome.fandom.com/wiki/Yuuna"><img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/yuuna.png" title="Yuuna" width="15%"></a>
-<a href="https://tfwiki.net/wiki/Minimus_Ambus"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/minimus.png" title="Minimus Ambus" width="15%"></a>
-<a href="https://vocamv.fandom.com/wiki/Kairi_Herring"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/Irreverent.png" title="Kairi Herring" width="15%"></a>
+<details>
+<summary>Interessi</summary>
+<u>Vocaloid/Utau</u>, <u>DnD</u>, Transformers, Umamusume, South Park, Deltarune, PRSK + altri
+<br><br>
+Lost media e preservazione dei media in generale, il cinema, misteri irrisolti, crimini e omicidi, le visual novel
+</details>
 
 <br>
 
-</div>
+<details>
+<summary>Mecore</summary>
+Personaggi alcuni scelti da me personalmente, altri dati da amici o quiz.
+<br>
+<a href="https://www.sekaipedia.org/wiki/Yoisaki_Kanade"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/kanade.jpg" title="Yoisaki Kanade" width="20%" style="border:solid 1px #ffe0e9"></a>
+<a href="https://www.sekaipedia.org/wiki/Asahina_Mafuyu"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/mafuyu.jpg" title="Asahina Mafuyu" width="20%" style="border:solid 1px #ffe0e9"></a>
+<a href="https://www.sekaipedia.org/wiki/Shinonome_Ena"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/ena.jpg" title="Shinonome Ena"  width="20%" style="border:solid 1px #ffe0e9"></a>
+<a href="https://www.sekaipedia.org/wiki/Akiyama_Mizuki"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/mizuki.jpg" title="Akiyama Mizuki"  width="20%" style="border:solid 1px #ffe0e9"></a>
+<a href="https://www.sekaipedia.org/wiki/Tenma_Tsukasa"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/tsukasa.jpg" title="Tenma Tsukasa" width="20%" style="border:solid 1px #ffe0e9"></a>
+<a href="https://www.sekaipedia.org/wiki/Kusanagi_Nene"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/nene.jpg" title="Nene Kusanagi" width="20%" style="border:solid 1px #ffe0e9"></a>
 
-</div>
+<a href="https://d4dj.fandom.com/wiki/Shiratori_Kurumi"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/kurumi.jpg" title="Shiratori Kurumi" width="20%" style="border:solid 1px #ffe0e9"></a>
+<a href="https://d4dj.fandom.com/wiki/Fukushima_Noa"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/noa.jpg" title="Fukushima Noa" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://bandori.miraheze.org/wiki/Maruyama_Aya"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/aya.jpg" title="Maruyama Aya" width="20%" style="border:solid 1px #ffe0e9"></a>
+<a href="https://bandori.miraheze.org/wiki/Ushigome_Rimi"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/rimi.jpg" title="Ushigome Rimi" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://alienstage.fandom.com/wiki/Luka"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/lukaalnst.jpg" title="Luka" width="20%" style="border:solid 1px #ffe0e9"></a>
+<a href="https://alienstage.fandom.com/wiki/Luka"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/sua.jpg" title="Sua" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://umamusu.wiki/Seiun_Sky"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/sky.jpg" title="Seiun Sky" width="20%" style="border:solid 1px #ffe0e9"></a>
+<a href="https://umamusu.wiki/Agnes_Digital"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/digital.jpg" title="Agnes Digital" width="20%" style="border:solid 1px #ffe0e9"></a>
+<a href="https://umamusu.wiki/Sweep_Tosho"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/sweep.jpg" title="Sweep Tosho" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://dandys-world-robloxhorror.fandom.com/wiki/Cosmo"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/cosmo.jpg" title="Cosmo" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://battlefordreamisland.fandom.com/wiki/Bubble"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/bubble.jpg" title="Bubble" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://regretevator.fandom.com/wiki/Gregoriah"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/gregoriah.jpg" title="Gregoriah" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://needystreameroverload.wiki.gg/wiki/Ame-chan"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/amechan.jpg" title="Ame-chan" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://southpark.wiki.gg/wiki/Butters_Stotch"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/butters.jpg" title="Butters Stotch" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://love-angel-syndrome.fandom.com/wiki/Yuuna"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/yuuna.jpg" title="Yuuna" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://tfwiki.net/wiki/Minimus_Ambus"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/minimus.jpg" title="Minimus Ambus" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+<a href="https://vocamv.fandom.com/wiki/Kairi_Herring"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mecore/kairi.jpg" title="Kairi Herring" width="20%" style="border:solid 1px #ffe0e9"></a>
+
+
+</details>
 
 <br><br>
+
+<text style="font-size:0.8em"><a href="/home.html"> // indietro</a></text>
+
+</div>
+
+
+<br><br>
+
+
 
 </body>
 
