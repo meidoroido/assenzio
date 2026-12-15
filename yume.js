@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
 <div id="img"></div>
 
 <div id="inbox">
-this cat is a <b>sharing</b> <b>Super Creek</b> <b>yume</b><br>
+This cat is a <b>sharing</b> <b>Super Creek</b> <b>yume</b><br>
 <a href="https://moekkis.neocities.org/yumeclique.html">join the yumeclique !</a>
 </div>
 </div>
@@ -17,6 +17,7 @@ this cat is a <b>sharing</b> <b>Super Creek</b> <b>yume</b><br>
 <style>
 
 .yumering {
+    color: #602437;
     display:flex;
     box-sizing:border-box;
     gap:10px;
