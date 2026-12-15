@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
 <div id="img"></div>
 
 <div id="inbox">
-this webmaster is a <b>sharing</b> <b>Pink</b> <b>yume</b><br>
+this cat is a <b>sharing</b> <b>Super Creek</b> <b>yume</b><br>
 <a href="https://moekkis.neocities.org/yumeclique.html">join the yumeclique !</a>
 </div>
 </div>
@@ -29,13 +29,13 @@ this webmaster is a <b>sharing</b> <b>Pink</b> <b>yume</b><br>
     border: 1px solid black;
     font-smooth:never;
     -webkit-font-smoothing:none;
-    background: linear-gradient(to bottom, transparent, white), url('https://files.catbox.moe/dbv9b2.gif');
+    background: linear-gradient(to bottom, transparent, white), url('https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/yumebox.gif');
     background-size: 100px;
 }
 
 .yumering #img {
     width: 90px; height: 90px;
-    background-image: url('https://file.garden/aP5vCKAZw0hKw66q/0c61.jpg'); /*IMPORTANT!! REPLACE THIS WITH YOUR FAV!*/
+    background-image: url('https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/creek2.jpg'); /*IMPORTANT!! REPLACE THIS WITH YOUR FAV!*/
     border:1px solid black;
     border-radius: 2px;
     background-size:cover;
