@@ -8,10 +8,40 @@
 <link rel="shortcut icon" href="/">
 
 <style>
+
+:root, body.♡{
+--color: #fff0f3;
+--font: #590d22;
+--link: #c9184a;
+--h2: #ff4d6d;
+}
+
+body.♥{
+--color: #590d22;
+--font: #fff0f3;
+--link: #bfd8bd;
+--h2: #ff8fa3;
+}
+
+:root, body.♡{
+--color: #fff0f3;
+--font: #590d22;
+--link: #c9184a;
+--h2: #ff4d6d;
+--h3: #ff4d6d;
+}
+
+body.♥{
+--color: #590d22;
+--font: #fff0f3;
+--link: #ffb3c1;
+--h2: #ff8fa3;
+--h3: #ff8fa3;
+}
     
 body{
-background-color: #602437;
-color: #ffe0e9;
+background-color: var(--color);
+color: var(--font);
 font-size: 1em;
 font-family: times;
 }
@@ -22,28 +52,24 @@ margin-bottom: 0.2em;
 }
 
 a{
-color: #ff7aa2;
+color: var(--link);
 text-decoration: underline;
 }
 
 a:hover{
-color: #ff7aa2;
+color: var(--link);
 text-decoration: underline double;
 cursor: crosshair;
 }
 
 a:visited{
-color: #ff7aa2;
+color: var(--link);
 text-decoration: underline;
 }
 
 hr{
-border: 1px dashed #3B393E;
+border: 1px dashed var(--font);
 border-bottom: none;
-}
-
-em{
-background: #8F1437;
 }
 
 
@@ -53,6 +79,22 @@ padding: 0.2em;
 margin-left: auto;
 margin-right: auto;
 margin-top: 10em;
+}
+
+.theme-toggle {
+all: unset;
+position: fixed;
+top: 10px; right: 10px;
+color: var(--link);
+padding: 0.2em;
+font-weight: bold;
+border: 1px dotted var(--link);
+cursor: crosshair;
+z-index: 1000;
+}
+body.♥ .theme-toggle {
+color: var(--link);
+border-color: var(--link);
 }
 
 @media (max-width:800px){
@@ -75,10 +117,38 @@ width: 95%;
 
 <body>
     
+    <button id="theme-toggle" class="theme-toggle">dark theme</button>
+
+   <script>
+    /* === this is the script for the colour change! Put it before you close the </body> === */
+    const btn = document.getElementById('theme-toggle');
+    const saved = localStorage.getItem('theme');
+
+    function setTheme(t) {
+      document.body.classList.remove('♡','♥');
+      document.body.classList.add(t);
+      localStorage.setItem('theme', t);
+      /* === here u can change the emoji or writing that appears on the button === */
+     btn.textContent = t === '♥' ? '♥' : '♡';
+    }
+
+    if (saved === '♡' || saved === '♥') {
+      setTheme(saved);
+    } else {
+      const dark = window.matchMedia('(prefers-color-scheme: ♥)').matches;
+      setTheme(dark ? '♥' : '♡');
+    }
+
+    btn.addEventListener('click', () => {
+      const current = document.body.classList.contains('♥') ? '♥' : '♡';
+      setTheme(current === '♥' ? '♡' : '♥');
+    });
+  </script>
+    
 <div class="main">
     
 <h2>Cliques</h2>
-<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/supercreek" style="float:left;border:1px solid #ffe0e9;margin-right:0.5em">
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/supercreek" style="float:left;border:1px solid var(--font);margin-right:0.5em">
 I really enjoy cliques (like fanlistings) and i love joining/collecting them.
 <br>
 This is a list of all the cliques i'm in + i'll made some myself in the future!
@@ -236,10 +306,12 @@ This page is image heavy, refresh the page if some contents are missing.
 <br><br>
 
 <a href="https://bungle.online/clique"><img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/clqfan/angelweb.png" alt="Angel resting upon a computer"></a>
+<a href="https://miku.oiran.org/"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/vocaloidunion.gif"></a>
 <a href="https://oodlecat.neocities.org/"><img src="https://file.garden/aJJVPUa3yQqsHRx2/BeagleIcon.png" title="nintendogs fan :: Beagle"></a>
 <a href="https://moonflowerpetz.neocities.org/clique"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/rainydays.gif"></a>
+<a href="https://jyosouboy.web.fc2.com/"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/crossdresser.gif"></a>
 <a href="https://deathbusters.org/romantic/"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/romantic.png" width="88px" height="31px"></a>
-<a href="https://web.archive.org/web/20091027001509/http://es.geocities.com/ficsclique/codes.html"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/imagination.gif"></a> 
+<a href="https://web.archive.org/web/20091027001509/http://es.geocities.com/ficsclique/codes.html"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/imagination.gif"></a>
 <a href="https://dust.kuchiki.net/" target="_blank"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/healer.gif" title="MMORPG // HEALER"></a>
 <a href="https://sweet-pea.neocities.org/cliques/whosdere" target="_blank"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/utsudere.gif"></a>
 
