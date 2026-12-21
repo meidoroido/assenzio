@@ -1,40 +1,55 @@
- <html>
+<html>
 
 <head>
-
+    
 <meta charset="utf8">
 <meta name="viewport" content="width=device-width, initial scale=1">
-<title>Selfships</title>
+<title>Selfship</title>
 <link rel="shortcut icon" href="/">
 
 
 <style>
 
-:root, body.❀{
---color: #fff;
---font: #000;
---link: #77bfa3;
---h2: #00b4d8;
---h3: #00b4d8;
+:root, body.♡{
+--color: #fff0f3;
+--font: #590d22;
+--link: #c9184a;
+--h2: #ff4d6d;
 }
 
-body.✿{
---color: #000;
---font: #fff;
+body.♥{
+--color: #590d22;
+--font: #fff0f3;
 --link: #bfd8bd;
---h2: #90e0ef;
---h3: #90e0ef;
+--h2: #ff8fa3;
+}
+
+:root, body.♡{
+--color: #fff0f3;
+--font: #590d22;
+--link: #c9184a;
+--h2: #ff4d6d;
+--h3: #ff4d6d;
+}
+
+body.♥{
+--color: #590d22;
+--font: #fff0f3;
+--link: #ffb3c1;
+--h2: #ff8fa3;
+--h3: #ff8fa3;
 }
 
 
 a{
 color: var(--link);
-text-decoration: none;
+text-decoration: underline;
+font-weight: bold;
 }
 
 a:hover{
 color: var(--link);
-text-decoration: underline dotted;
+text-decoration: underline double;
 cursor: crosshair;
 }
 
@@ -43,9 +58,10 @@ color: var(--link);
 }
 
 ::selection{
-background: #00b4d8;
-color: #fff;
+background: var(--font);
+color: var(--color);
 }
+
 
 h2{
 color: var(--h2)
@@ -56,21 +72,13 @@ color: var(--h3)
 }
 
 b, i{
-color: #e5383b;
-}
-
-[id] {
-	display: none;
-}
-[id]:target {
-  display:block;
+color: var(--h2);
 }
 
 hr{
   border-top: 1px solid var(--font);
   border-bottom: none;
 }
-
 
 
 body{
@@ -80,25 +88,16 @@ font-size: 1em;
 font-family: times;
 }
 
-.link{
-width: 40%;
-margin-left: auto;
-margin-right: auto;
-text-align: center;
-}
-
 .main{
 width: 40%;
-margin-left: auto;
-margin-right: auto;
-margin-top: 1em;
+margin-left: 10em;
 }
 
 .list{
 width: 90%;
-height: 100px;
+height: auto;
 overflow: auto;
-border: 1px dotted var(--font);
+border: 1px solid var(--font);
 padding: 0.5em;
 }
 
@@ -113,28 +112,19 @@ border: 1px dotted var(--link);
 cursor: crosshair;
 z-index: 1000;
 }
-body.✿ .theme-toggle {
+body.♥ .theme-toggle {
 color: var(--link);
 border-color: var(--link);
 }
 
-
-
 @media (max-width:800px){
-
-.link{
-width: 95%;
-}
 
 .main{
 width: 95%;
+margin-left: 0em;
 }
 
 .list{
-width: 95%;
-}
-
-.lista{
 width: 95%;
 }
 
@@ -154,70 +144,45 @@ width: 95%;
     const saved = localStorage.getItem('theme');
 
     function setTheme(t) {
-      document.body.classList.remove('❀','✿');
+      document.body.classList.remove('♡','♥');
       document.body.classList.add(t);
       localStorage.setItem('theme', t);
       /* === here u can change the emoji or writing that appears on the button === */
-     btn.textContent = t === '✿' ? '✿' : '❀';
+     btn.textContent = t === '♥' ? '♥' : '♡';
     }
 
-    if (saved === '❀' || saved === '✿') {
+    if (saved === '♡' || saved === '♥') {
       setTheme(saved);
     } else {
-      const dark = window.matchMedia('(prefers-color-scheme: ✿)').matches;
-      setTheme(dark ? '✿' : '❀');
+      const dark = window.matchMedia('(prefers-color-scheme: ♥)').matches;
+      setTheme(dark ? '♥' : '♡');
     }
 
     btn.addEventListener('click', () => {
-      const current = document.body.classList.contains('✿') ? '✿' : '❀';
-      setTheme(current === '✿' ? '❀' : '✿');
+      const current = document.body.classList.contains('♥') ? '♥' : '♡';
+      setTheme(current === '♥' ? '♡' : '♥');
     });
   </script>
-  
-<div class="link">
-<img src="https://i.postimg.cc/BvnPYMZ6/a1eebf.gif" width="50%" style="-webkit-mask-image: url(https://i.ibb.co/JjDXBPr/ED5929-CE-1-D66-4-EC4-8-F8-A-14792-D8-F2384.png);-webkit-mask-size: 100%;-webkit-mask-repeat: no-repeat;border-radius: 1px;-webkit-mask-position: center;     
-    ">
-<br>
-<h2 style="margin-bottom:0px;margin-top:-30px;margin-left:40%;">L'assenzio</h2>
-<a href="/index.html">Inizio</a> 
-<a href="/webmaster.html">Webmaster</a> 
-<font style="text-decoration: line-through;"><a href="/">Sito</a></font>
-<a href="/scrittoio.html">Scrittoio</a>
-<font style="text-decoration: line-through;"><a href="/">Studio</a></font>
-<font style="text-decoration: line-through;"><a href="/">Media</a></font>
-<font style="text-decoration: line-through;"><a href="/">Shrines</a></font>
-<a href="/links.html">Links</a> 
-<a href="https://assenzio.atabook.org/">Guestbook </a>
-<br><br>
-<a href="/fanboy.html">Fanboy</a> . <a href="/webmaster.html">Webmaster</a>
-</div>
 
 <div class="main">
 
-<h2 style="margin-bottom:0px">In generale ⋆˚꩜｡</h2>
-
-Si, ho quasi 23 anni e mi selfshippo con personaggi non reali invece che avere cotte per persone reali, ma onestamemente chissene frega lol :p
+<a href="https://www.jellymuffin.com/icons/"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/chii.gif" style="float:left;border:solid 1px var(--font);margin-right:0.5em"></a>
+Una cosa che non ho menzionato nella sezione <a href="">fanboy</a> e che nei media che consumo, ho sempre uno o due personaggi che amo alla follia.
 <br>
-Uso sia <i>selfshipper</i> che <i>yumedanshi</i> + termini affini
+Il genere di personaggio non è mai lo stesso. Lo spettro del carattere e dell'archetipo oscilla da una sponda all'altra, ma non nascondo il fatto che ho degli archetipi preferiti (più mentally ill sono, meglio è).
 <br><br>
-Comunque, una cosa che non ho menzionato nella sezione fanboy e che nei media che consumo, ho sempre un personaggio che amo molto o alla follia.
+Ho cominciato ad utilizzare i termine yumedanshi e selfshipper tre anni fa, ma già da prima mi capitava spesso di assegnarmi come fidanzato o come parente di un qualche personaggio che amavo.
 <br>
-Il genere e il carattere del personaggio contano poco, molto spesso non seguono un filone preciso: alcuni sono dei semplici sfigati, altri dovrebbero stare in un istituto psichiatrico, altri invece sono solo silly :3c
-<br><br>
-
-Ho cominciato a selfshipparmi "seriamente" di recente, un anno o due fa, ma già da prima mi capitava spesso di assegnarmi come fidanzato o come parente di un qualche personaggio che amavo.
+Non mi danno fastidio i doubles, anzi, sono molto contento quando vedo altri fan dei miei F/Os. 
 <br>
-Mi identifico come uno sharing yumedanshi, non mi danno fastidio gli altri selfshipper e apprezzo molto quando altre persone amano il mio stesso F/O.
-<br>
-Unica eccezzione per Ame-Chan/KAngel, per lei sono più selettivo a causa dei fan.
+Eccenzion fatta per Ame-Chan, per lei sono più selettivo a causa dei fan.
 <br><br>
 Uso sempre OC per le mie selfship, e utilizzo self-inserts solo per le mie F/Os femmine.
 
-<h2 style="margin-bottom:0px">F/Os romantici ⋆˚꩜｡</h2>
-
+<h3>F/Os romantici ♥</h3>
 <div class="list">
-<img src="https://i.postimg.cc/ZYxjCYsp/tangerine.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Tangerine</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/tangerine" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Tangerine (Dal 2022)</b>
 <br>
 <i>Bullet train</i>
 <hr>
@@ -227,8 +192,8 @@ wip
 <br>
 
 <div class="list">
-<img src="https://i.postimg.cc/gcx8Pz95/Henry.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Henry</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/henry.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Henry (Dal 2024)</b>
 <br>
 <i>ACNL/ACNH</i>
 <hr>
@@ -238,8 +203,8 @@ wip
 <br>
 
 <div class="list">
-<img src="https://i.postimg.cc/pLRmyx7W/vector.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Vector</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/vector.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Vector (Dal 2024)</b>
 <br>
 <i>Sonic</i>
 <hr>
@@ -249,30 +214,8 @@ wip
 <br>
 
 <div class="list">
-<img src="https://i.postimg.cc/BvtQ1vBk/anya.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Anya</b>
-<br>
-<i>Mouthwashing</i>
-<hr>
-wip
-</div>
-
-<br>
-
-<div class="list">
-<img src="https://i.postimg.cc/9fBtzJ1K/rodger.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Rodger</b>
-<br>
-<i>Dandy's World (art by twistedjerky)</i>
-<hr>
-wip
-</div>
-
-<br>
-
-<div class="list">
-<img src="https://i.postimg.cc/Mp5mp99h/bassie.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Bassie</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/rodger.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Rodger (Dal 2025)</b>
 <br>
 <i>Dandy's World</i>
 <hr>
@@ -282,10 +225,10 @@ wip
 <br>
 
 <div class="list">
-<img src="https://i.postimg.cc/DfRC9pNB/mozelle.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Mozelle</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/bassie.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Bassie (Dal 2025)</b>
 <br>
-<i>Regretevator</i>
+<i>Dandy's World</i>
 <hr>
 wip
 </div>
@@ -293,8 +236,8 @@ wip
 <br>
 
 <div class="list">
-<img src="https://i.postimg.cc/4NJKxsjR/angelicrain.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Ame-chan/KAngel</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/ame-angel.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Ame-chan/KAngel (Dal 2026)</b>
 <br>
 <i>NSO</i>
 <hr>
@@ -304,8 +247,8 @@ wip
 <br>
 
 <div class="list">
-<img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/selfship/supercreek.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Super Creek</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/teheh.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Super Creek (Dal 2026)</b>
 <br>
 <i>Umamusume</i>
 <hr>
@@ -315,30 +258,19 @@ wip
 <br>
 
 <div class="list">
-<img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/selfship/pink" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Pink/Mad Mew Mew</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mirage.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Mirage (Dal 2026)</b>
 <br>
-<i>Deltarune</i>
+<i>Transformers</i>
 <hr>
 wip
 </div>
 
-<h2 style="margin-bottom:0px">F/Os platonici ⋆˚꩜｡</h2>
+<h3>F/Os familiari ♥</h3>
 
 <div class="list">
-<img src="https://i.postimg.cc/qqBk4Mq1/akiyamamizuki.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Akiyama Mizuki</b>
-<br>
-<i>PRSK</i>
-<hr>
-wip
-</div>
-
-<h2 style="margin-bottom:0px">F/Os familiari ⋆˚꩜｡</h2>
-
-<div class="list">
-<img src="https://i.postimg.cc/hhFpVhmx/akumeiku.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Akume Iku</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/ikuu.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Akume Iku (Dal 2021)</b>
 <br>
 <i>MAIDLOID/UTAULOID</i>
 <hr>
@@ -348,8 +280,8 @@ wip
 <br>
 
 <div class="list">
-<img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/selfship/koby.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Koby</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/koby.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Koby (Dal 2018)</b>
 <br>
 <i>One Piece</i>
 <hr>
@@ -359,20 +291,68 @@ wip
 <br>
 
 <div class="list">
-<img src="https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/selfship/usopp.png" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
-<b>Usopp</b>
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/usopp.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Usopp (Dal 2018)</b>
 <br>
 <i>One Piece</i>
 <hr>
 wip
 </div>
 
+<h3>Vecchi F/Os ♥</h3>
+
+<div class="list">
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/anya.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Anya (2024-26)</b>
+<br>
+<i>Mouthwashing</i>
+<hr>
+wip
+</div>
+
+<br>
+
+<div class="list">
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mozelle.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Mozelle (2025-26)</b>
+<br>
+<i>Regretevator</i>
+<hr>
+wip
+</div>
+
+<br>
+
+<div class="list">
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/pink.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Pink/Mad Mew Mew (2026)</b>
+<br>
+<i>Deltarune</i>
+<hr>
+wip
+</div>
+
+<br>
+
+<div class="list">
+<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/mizukii.jpg" style="border: 1px solid var(--font); float:left; margin-right:0.5em" width="100px">
+<b>Akiyama Mizuki (2023-2026)</b>
+<br>
+<i>PRSK</i>
+<hr>
+wip
+</div>
+
+<br><br>
+
+<text style="font-size:0.8em"><a href="/home.html"> // indietro</a></text>
+
+</div>
+
 
 <br><br>
 
 
-
-</div>
 
 </body>
 
