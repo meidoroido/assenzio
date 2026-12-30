@@ -4,56 +4,52 @@
     
 <meta charset="utf8">
 <meta name="viewport" content="width=device-width, initial scale=1">
-<title>Non umanità</title>
+<title>Alterhumanity</title>
 <link rel="shortcut icon" href="/">
 
 
 <style>
 
-@font-face {
-  font-family: 'webfont';
-  src: url(https://file.garden/aP5vCKAZw0hKw66q/Qualcosa/000webfont.ttf);
+:root, body.♡{
+--color: #fff0f3;
+--font: #590d22;
+--link: #c9184a;
+--h2: #ff4d6d;
 }
 
-:root, body.❀{
---color: #fff;
---font: #000;
---link: #77bfa3;
---h2: #00b4d8;
-}
-
-body.✿{
---color: #000;
---font: #fff;
+body.♥{
+--color: #590d22;
+--font: #fff0f3;
 --link: #bfd8bd;
---h2: #90e0ef;
+--h2: #ff8fa3;
 }
 
-:root, body.❀{
---color: #fff;
---font: #000;
---link: #77bfa3;
---h2: #00b4d8;
---h3: #00b4d8;
+:root, body.♡{
+--color: #fff0f3;
+--font: #590d22;
+--link: #c9184a;
+--h2: #ff4d6d;
+--h3: #ff4d6d;
 }
 
-body.✿{
---color: #000;
---font: #fff;
---link: #bfd8bd;
---h2: #90e0ef;
---h3: #90e0ef;
+body.♥{
+--color: #590d22;
+--font: #fff0f3;
+--link: #ffb3c1;
+--h2: #ff8fa3;
+--h3: #ff8fa3;
 }
 
 
 a{
 color: var(--link);
-text-decoration: none;
+text-decoration: underline;
+font-weight: bold;
 }
 
 a:hover{
 color: var(--link);
-text-decoration: underline dotted;
+text-decoration: underline double;
 cursor: crosshair;
 }
 
@@ -62,8 +58,8 @@ color: var(--link);
 }
 
 ::selection{
-background: #00b4d8;
-color: #fff;
+background: var(--font);
+color: var(--color);
 }
 
 h2{
@@ -75,7 +71,7 @@ color: var(--h3)
 }
 
 b, i{
-color: #e5383b;
+color: var(--link);
 }
 
 hr{
@@ -93,8 +89,7 @@ font-family: times;
 
 .main{
 width: 40%;
-margin-right: auto;
-margin-top: 1em;
+margin-left: 10em;
 }
 
 .theme-toggle {
@@ -108,26 +103,26 @@ border: 1px dotted var(--link);
 cursor: crosshair;
 z-index: 1000;
 }
-body.✿ .theme-toggle {
+body.♥ .theme-toggle {
 color: var(--link);
 border-color: var(--link);
 }
-
 
 @media (max-width:800px){
 
 .main{
 width: 95%;
+margin-left: 0em;
 }
 
 }
 
 </style>
 
-
 </head>
 
 <body>
+
 
  <button id="theme-toggle" class="theme-toggle">dark theme</button>
 
@@ -137,36 +132,35 @@ width: 95%;
     const saved = localStorage.getItem('theme');
 
     function setTheme(t) {
-      document.body.classList.remove('❀','✿');
+      document.body.classList.remove('♡','♥');
       document.body.classList.add(t);
       localStorage.setItem('theme', t);
       /* === here u can change the emoji or writing that appears on the button === */
-     btn.textContent = t === '✿' ? '✿' : '❀';
+     btn.textContent = t === '♥' ? '♥' : '♡';
     }
 
-    if (saved === '❀' || saved === '✿') {
+    if (saved === '♡' || saved === '♥') {
       setTheme(saved);
     } else {
-      const dark = window.matchMedia('(prefers-color-scheme: ✿)').matches;
-      setTheme(dark ? '✿' : '❀');
+      const dark = window.matchMedia('(prefers-color-scheme: ♥)').matches;
+      setTheme(dark ? '♥' : '♡');
     }
 
     btn.addEventListener('click', () => {
-      const current = document.body.classList.contains('✿') ? '✿' : '❀';
-      setTheme(current === '✿' ? '❀' : '✿');
+      const current = document.body.classList.contains('♥') ? '♥' : '♡';
+      setTheme(current === '♥' ? '♡' : '♥');
     });
   </script>
-  
-<div class="main">
-<h2 style="margin-bottom:0px">Alterhumanity</h2>
-<br>
 
-<img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/meee.png" width="20%" style="float:left; margin-right:0.5em; border: 1px solid var(--font)" title="foto del webmaster">
+<div class="main">
+    
+
+<a href="https://www.tumblr.com/oldinterneticons/tagged/cats"><img src="https://file.garden/ard98b23HZ4-I5i_/assenzio/V2/thewebmaster.jpg" width="20%" style="float:left; margin-right:0.5em; border: 1px solid var(--font)" title="foto del webmaster"></a>
 All'inizio, volevo creare una pagina apposta per parlare dell'argomento, come ho fatto per il mio fandom ID e le mie selfship, poi mi sono accorto che avevo poco da dire. 
 <br>
 Quindi, alla fine, ho deciso di metterlo qui.
 <br><br>
-Ho scoperto l'alterhumanity community nel 2024/2025, ma ho cominciato solo di recente ad identificarmi come alterhuman/non-umano, per la precisione con i termini otherhearted e synpath.
+Ho scoperto l'alterhumanity nel 2024/2025, ma ho cominciato solo di recente ad identificarmi come alterhuman/non-umano, per la precisione con i termini otherhearted e synpath.
 <br><br>
 <i>"Ma non sono otherhearted e synpath sinonimi?"</i> 
 <br>
@@ -195,8 +189,17 @@ So, ovviamente, che sono umano, quindi evitate di pensare che tutto questo sia u
 <br>
 - Yuuna di <a href="https://love-angel-syndrome.fandom.com/wiki/Yuuna">Love angel syndrome</a>
 
+<br><br>
+
+<text style="font-size:0.8em"><a href="/annotazioni.html"> // indietro</a></text>
+
 </div>
-  
+
+
+<br><br>
+
+
+
 </body>
 
 </html>
